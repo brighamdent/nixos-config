@@ -1,7 +1,8 @@
-{ config, ... }:
+{ config, pkgs, ... }:
 {
   programs.vesktop = {
     enable = true;
+    package = pkgs.unstablePkgs.vesktop;
     vencord.settings = {
       enabledThemes = [ "wal.css" ];
       transparent = true;

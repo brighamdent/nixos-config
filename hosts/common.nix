@@ -36,6 +36,7 @@
     [
       home-manager
       kdePackages.kio-extras
+      nordvpn
     ]
     ++ [
       inputs.rose-pine-hyprcursor.packages.${pkgs.system}.default
@@ -85,6 +86,7 @@
       "lp"
       "lpadmin"
       "docker"
+      "nordvpn"
     ];
   };
 
