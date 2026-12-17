@@ -114,6 +114,7 @@ in
   };
 
   services.playerctld.enable = true;
+  services.nordvpn.enable = true;
 
   home.packages =
     with pkgs;
@@ -161,6 +162,7 @@ in
     ]
     ++ (with pkgs.unstablePkgs; [
       eden
+      nordvpn
     ])
     ++ builtins.attrValues myPkgs;
 
